@@ -63,6 +63,10 @@ Acompanhe meu perfil para descobrir novas publicações e atualizações dos meu
 
 <br /><br />
 
+<a href="https://documentacao.senior.com.br/tecnologia/5.10.4/editor-de-regras/editform.htm"><img src="https://img.shields.io/badge/LSP-7C3AED?style=for-the-badge" alt="LSP (Linguagem Senior de Programação)" /></a>
+
+<br /><br />
+
 <sub>Vitrine inicial para personalização. As linguagens dos repositórios públicos aparecem no painel abaixo.</sub>
 
 </div>
